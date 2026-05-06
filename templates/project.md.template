@@ -1,0 +1,31 @@
+---
+tags: [project, {{TOPIC}}]
+updated: {{DATE}}
+status: active
+started: {{DATE}}
+---
+
+# {{PROJECT_NAME}}
+
+## Goal
+What does done look like? Concrete, measurable.
+
+## Why
+Why does this matter? Will it still matter in 6 months?
+
+## Stakeholders
+Who cares about this? Who blocks decisions?
+
+## Current state
+What's the status right now? Update with each `/today`.
+
+## Open questions
+-
+-
+
+## Recent activity
+- {{DATE}}: project started
+
+## Related
+- [[entity-1]]
+- [[entity-2]]

@@ -1,0 +1,27 @@
+---
+tags: [{{TAGS}}]
+updated: {{DATE}}
+type: {{TYPE}}
+maturity: rough
+---
+
+# {{TITLE}}
+
+## TL;DR
+A 1-2 sentence summary that future-you will recognize.
+
+## Context
+Why does this entity matter? When do you encounter it?
+
+## Mental model
+The simplest accurate way to think about this.
+
+## Gotchas
+Things that surprised you or that you keep forgetting.
+
+## Related
+- [[related-entity-1]]
+- [[related-entity-2]]
+
+## Sources
+- [Title](url) — what you got from it
